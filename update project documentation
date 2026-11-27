@@ -1,0 +1,51 @@
+Python Security Automation Project
+
+Project Overview
+
+For this assignment, I worked with Python to create a socket connection and a basic port scanner. The purpose of this project was to better understand how computers communicate over a network and how Python can help automate security assessments.
+
+Part 1: Socket Connection
+
+I used two Python scripts, server.py and client.py, to establish a connection between a client and server. The client sends a message, and the server receives it and sends a response.
+
+I also tested disconnecting from the server and how the program handles connection errors when the server is not running.
+
+Commands used:
+
+python3 server.py --port 5050
+python3 client.py --port 5050
+
+Part 2: Port Scanner
+
+I used port_scanner.py to scan different TCP ports and identify which were open or closed. I tested common ports, custom port ranges, and invalid inputs.
+
+Commands used:
+
+python3 port_scanner.py --ports 5050 80 443 22 21
+python3 port_scanner.py --range 5048 5052
+
+I also tested the scanner against the authorized testing host scanme.nmap.org.
+
+Testing Results
+
+Successfully established a client-server connection.
+
+Sent and received messages between the client and server.
+
+Tested clean disconnection and connection errors.
+
+Identified open and closed ports.
+
+Tested invalid port numbers and custom port ranges.
+
+Compared scanning performance across different ranges.
+
+Ran five automated tests successfully.
+
+What I Learned
+
+This project helped me better understand Python socket programming and how port scanners can be used during security assessments. I also learned the importance of error handling, testing, and only scanning systems with proper authorization.
+
+AI Assistance
+
+ChatGPT was used to help develop the initial scripts and troubleshoot errors. I tested the programs in VS Code on my Mac.
