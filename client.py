@@ -5,7 +5,7 @@ from datetime import datetime
 import socket
 
 HOST = "127.0.0.1"
-DEFAULT_PORT = 5000
+DEFAULT_PORT = 5050
 
 
 def log(message: str) -> None:
