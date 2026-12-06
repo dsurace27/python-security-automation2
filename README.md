@@ -49,8 +49,7 @@ Capture your own screenshots of (1) the program rating a short fictional passwor
 
 ## Development assistance
 
-This example implementation was created with ChatGPT assistance. Review, test, and describe any changes you make before submitting. Report AI assistance accurately in the final project report.
-
+This example implementation was created with AI assistance. Review, test, and describe any changes you make before submitting.
 ## References
 
 National Institute of Standards and Technology. (2025). *Digital identity guidelines: Authentication and authenticator management (SP 800-63B-4)*. https://pages.nist.gov/800-63-4/sp800-63b.html
